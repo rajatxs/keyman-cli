@@ -1,0 +1,33 @@
+{
+    "name": "@rxpm/keyman-cli",
+    "version": "0.0.1",
+    "description": "Simple key management CLI tool",
+    "main": "cmd/keyman.js",
+    "bin": {
+        "keyman": "cmd/keyman.js"
+    },
+    "preferGlobal": true,
+    "license": "ISC",
+    "type": "module",
+    "markdown": "github",
+    "scripts": {
+        "start": "node cmd/keyman.js"
+    },
+    "keywords": [
+        "keyman",
+        "key management",
+        "cli"
+    ],
+    "author": {
+        "name": "Rajat Sharma",
+        "email": "rajatxt@proton.me",
+        "url": "https://github.com/rajatxs"
+    },
+    "dependencies": {
+        "chalk": "^5.4.1",
+        "cli-table3": "^0.6.5",
+        "commander": "^14.0.0",
+        "inquirer": "^12.9.0",
+        "lowdb": "^7.0.1"
+    }
+}

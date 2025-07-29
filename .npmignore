@@ -1,0 +1,11 @@
+temp
+appdata
+.vscode
+.cache
+
+.DS_Store
+.prettierrc
+.env
+keys.json
+*.log
+*.zip

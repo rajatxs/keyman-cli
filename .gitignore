@@ -1,0 +1,10 @@
+node_modules
+temp
+build
+dist
+.vscode
+.cache
+
+.env
+keys.json
+.DS_Store
