@@ -1,3 +1,12 @@
+/**
+ * File: models/Key.js
+ * Author: Rajat Sharma
+ * Email: rajatxt@proton.me
+ * Date: 2025-07-30
+ * License: ISC
+ * Description: Key model
+ */
+
 export class Key {
     name = '';
     value = '';

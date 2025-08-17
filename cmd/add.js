@@ -1,3 +1,12 @@
+/**
+ * File: cmd/add.js
+ * Author: Rajat Sharma
+ * Email: rajatxt@proton.me
+ * Date: 2025-07-30
+ * License: ISC
+ * Description: Command to add a new key
+ */
+
 import { Command } from 'commander';
 import chalk from 'chalk';
 import inquirer from 'inquirer';

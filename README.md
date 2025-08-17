@@ -56,10 +56,4 @@ keyman add mykey --filename custom-keys.json
 
 ## License
 
-ISC License
-
-## Author
-
-Rajat Sharma
-- Email: rajatxt@proton.me
-- GitHub: https://github.com/rajatxs
+ISC © [Rajat Sharma](https://gitlab.com/rajatxs)

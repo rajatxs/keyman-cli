@@ -1,4 +1,16 @@
 #!/usr/bin/env node
+
+/**
+ * Keyman CLI
+ * Simple key management utility
+ * File: cmd/keyman.js
+ * Author: Rajat Sharma
+ * Email: rajatxt@proton.me
+ * Date: 2025-07-30 12:06 AM
+ * License: ISC
+ * Description: Keyman CLI
+ */
+
 import { Command } from 'commander';
 import { listCommand } from './list.js';
 import { addCommand } from './add.js';
