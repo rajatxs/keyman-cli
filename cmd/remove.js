@@ -1,3 +1,12 @@
+/**
+ * File: cmd/remove.js
+ * Author: Rajat Sharma
+ * Email: rajatxt@proton.me
+ * Date: 2025-07-30
+ * License: ISC
+ * Description: Command to remove a key
+ */
+
 import { Command } from 'commander';
 import chalk from 'chalk';
 import store from '../lib/store.js';
