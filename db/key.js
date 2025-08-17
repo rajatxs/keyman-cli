@@ -1,3 +1,12 @@
+/**
+ * File: db/key.js
+ * Author: Rajat Sharma
+ * Email: rajatxt@proton.me
+ * Date: 2025-07-30
+ * License: ISC
+ * Description: Database file
+ */
+
 import store from '../lib/store.js';
 import { sha256 } from '../lib/crypto.js';
 import { Key } from '../models/Key.js';

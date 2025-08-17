@@ -1,3 +1,12 @@
+/**
+ * File: cmd/list.js
+ * Author: Rajat Sharma
+ * Email: rajatxt@proton.me
+ * Date: 2025-07-30
+ * License: ISC
+ * Description: Command to list all keys
+ */
+
 import { Command } from 'commander';
 import Table from 'cli-table3';
 import chalk from 'chalk';

@@ -1,13 +1,13 @@
 {
     "name": "@rxpm/keyman-cli",
-    "version": "0.0.2",
+    "version": "0.0.3",
     "description": "Simple key management CLI tool",
-    "homepage": "https://github.com/rajatxs/keyman-cli#readme",
+    "homepage": "https://gitlab.com/rajatxs/keyman-cli",
     "main": "cmd/keyman.js",
     "preferGlobal": true,
     "license": "ISC",
     "type": "module",
-    "markdown": "github",
+    "markdown": "standard",
     "bin": {
         "keyman": "cmd/keyman.js"
     },
@@ -21,16 +21,16 @@
     ],
     "repository": {
         "type": "git",
-        "url": "https://github.com/rajatxs/keyman-cli.git"
+        "url": "https://gitlab.com/rajatxs/keyman-cli.git"
     },
     "bugs": {
         "email": "rajatxt@proton.me",
-        "url": "https://github.com/rajatxs/keyman-cli/issues"
+        "url": "https://gitlab.com/rajatxs/keyman-cli/issues"
     },
     "author": {
         "name": "Rajat Sharma",
         "email": "rajatxt@proton.me",
-        "url": "https://github.com/rajatxs"
+        "url": "https://gitlab.com/rajatxs"
     },
     "dependencies": {
         "chalk": "^5.4.1",
